@@ -1,9 +1,4 @@
-const {
-  ensureFileSync,
-  readJsonSync,
-  writeJSON,
-  writeJSONSync,
-} = require("fs-extra");
+const { ensureFileSync, readJsonSync, writeJSONSync } = require("fs-extra");
 const path = require("path");
 
 const DB_PATH = path.resolve(__dirname, "database.json");

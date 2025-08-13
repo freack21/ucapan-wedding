@@ -14,9 +14,10 @@ app.post("/:id", (req, res) => {
   const sender = req.body.sender;
   const is_hadir = req.body.is_hadir;
   const text = req.body.text;
+  const jumlah = req.body.jumlah;
   const timestamp = req.body.timestamp;
 
-  addUcapan(req.params.id, { sender, text, is_hadir, timestamp });
+  addUcapan(req.params.id, { sender, text, jumlah, is_hadir, timestamp });
 
   res.status(200).json({
     success: true,
